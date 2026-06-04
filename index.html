@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Virekh Talwar - Backend Software Engineer specializing in C#, .NET, Clean Architecture, and Enterprise Application Development.">
+    <title>Virekh Talwar | Backend Software Engineer</title>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Virekh Talwar | Backend Engineer">
+    <meta property="og:description" content="Portfolio of Virekh Talwar, a Backend Software Engineer building scalable systems.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Lenis for Smooth Scroll -->
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.9/dist/lenis.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <!-- Brand text removed per request -->
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about" class="magnetic-btn">About</a></li>
+            <li><a href="#skills" class="magnetic-btn">Skills</a></li>
+            <li><a href="#projects" class="magnetic-btn">Projects</a></li>
+            <li><a href="#philosophy" class="magnetic-btn">Philosophy</a></li>
+            <li><a href="#contact" class="nav-btn magnetic-btn">Let's Talk</a></li>
+        </ul>
+        <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <!-- Hero Section -->
+            <section id="hero" class="hero">
+                <canvas id="hero-canvas"></canvas>
+                <div class="hero-content">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1 class="hero-name split-text">Virekh Talwar</h1>
+                    <div class="role-container">
+                        <span class="role-text">Full-Stack .NET Developer</span>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="mouse"></div>
+                    <span>Scroll</span>
+                </div>
+            </section>
+
+            <!-- About & Experience Section -->
+            <section id="about" class="about section-padding">
+                <div class="container">
+                    <h2 class="section-title"><span class="accent">01.</span> Professional Summary</h2>
+                    <p class="project-desc" style="max-width: 800px; margin-bottom: 4rem; font-size: 1.1rem; line-height: 1.8;">
+                        Full-Stack .NET Developer with hands-on experience building and maintaining real-world government web applications at the National Informatics Centre (NIC), Goa. Experienced in production systems, government workflow automation, ASP.NET Core development, SQL Server, legacy modernization, and Clean Architecture. Strong track record of solving real-world operational problems and supporting mission-critical government applications.
+                    </p>
+
+                    <h2 class="section-title"><span class="accent">02.</span> Experience</h2>
+                    <div class="timeline-container">
+                        <div class="timeline-line"></div>
+                        <div class="timeline-line-fill"></div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>Software Developer</h3>
+                                <span class="project-label" style="margin-bottom: 0.5rem;">National Informatics Centre (NIC), Goa | July 2025 – Present</span>
+                                <p>Contributed to development and maintenance of multiple government web applications. Worked on four government projects supporting real-world operational workflows. Resolved production issues during live government scheme rollouts. Worked on mission-critical systems used by departments and citizens. Improved workflow efficiency and system reliability. Collaborated with government stakeholders and technical teams, presenting technical solutions and demonstrations to senior officials.</p>
+                                <ul class="project-tech" style="margin-top: 1rem; flex-wrap: wrap;">
+                                    <li>ASP.NET Core</li><li>C#</li><li>SQL Server</li><li>Web Forms</li><li>REST APIs</li><li>EF Core</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>.NET Developer Intern</h3>
+                                <span class="project-label" style="margin-bottom: 0.5rem;">SPACETRIK INFOTECH | October 2020 – March 2021</span>
+                                <p>Backend development using ASP.NET Core and C#. Responsible for database integration and management, debugging, and issue resolution. Learned enterprise application architecture while supporting development and testing activities.</p>
+                                <ul class="project-tech" style="margin-top: 1rem; flex-wrap: wrap;">
+                                    <li>ASP.NET Core</li><li>C#</li><li>SQL Server</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="skills section-padding">
+                <div class="container">
+                    <h2 class="section-title"><span class="accent">03.</span> Technical Arsenal</h2>
+                    <div class="skills-universe">
+                        <div class="skill-category backend">
+                            <h3>Backend</h3>
+                            <div class="skill-nodes">
+                                <span class="skill-node">C#</span>
+                                <span class="skill-node">ASP.NET Core</span>
+                                <span class="skill-node">.NET Core</span>
+                                <span class="skill-node">Entity Framework Core</span>
+                                <span class="skill-node">REST APIs</span>
+                            </div>
+                        </div>
+                        <div class="skill-category architecture">
+                            <h3>Architecture</h3>
+                            <div class="skill-nodes">
+                                <span class="skill-node">Clean Architecture</span>
+                                <span class="skill-node">SOLID Principles</span>
+                                <span class="skill-node">Domain Driven Design</span>
+                                <span class="skill-node">Microservices</span>
+                            </div>
+                        </div>
+                        <div class="skill-category database">
+                            <h3>Database & Tools</h3>
+                            <div class="skill-nodes">
+                                <span class="skill-node">SQL Server</span>
+                                <span class="skill-node">Stored Procedures</span>
+                                <span class="skill-node">Database Design</span>
+                                <span class="skill-node">Git</span>
+                                <span class="skill-node">GitHub</span>
+                                <span class="skill-node">Visual Studio</span>
+                            </div>
+                        </div>
+                        <div class="skill-category current-focus" style="margin-top: 2rem;">
+                            <h3 style="color: var(--primary);">Current Focus</h3>
+                            <div class="skill-nodes">
+                                <span class="skill-node" style="border-color: var(--primary); color: var(--primary);">Advanced Clean Architecture</span>
+                                <span class="skill-node" style="border-color: var(--primary); color: var(--primary);">CQRS & MediatR</span>
+                                <span class="skill-node" style="border-color: var(--primary); color: var(--primary);">Domain Events</span>
+                                <span class="skill-node" style="border-color: var(--primary); color: var(--primary);">DevOps & CI/CD</span>
+                                <span class="skill-node" style="border-color: var(--primary); color: var(--primary);">Azure</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="projects section-padding">
+                <div class="container">
+                    <h2 class="section-title"><span class="accent">04.</span> Featured Work</h2>
+                    
+                    <div class="project-grid">
+                        <!-- Project 1 -->
+                        <article class="project-card">
+                            <div class="project-image-wrapper">
+                                <div class="project-image" style="background-image: url('assets/images/project1.jpg')"></div>
+                                <div class="project-overlay"></div>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-label">Flagship Project</span>
+                                <h3 class="project-title">Vehicle Queue Management System (QMS)</h3>
+                                <p class="project-desc" style="font-size: 0.95rem;">
+                                    <strong>Overview:</strong> End-to-end ownership of a critical government workflow automation system.<br><br>
+                                    <strong>Responsibilities:</strong> Designed the system architecture utilizing Clean Architecture principles. Engineered the ASP.NET Core backend and SQL Server database to handle complex government vehicle allocation workflows. Led the implementation and presented technical solutions directly to senior government stakeholders.
+                                </p>
+                                <ul class="project-tech">
+                                    <li>ASP.NET Core</li>
+                                    <li>C#</li>
+                                    <li>SQL Server</li>
+                                    <li>Clean Architecture</li>
+                                </ul>
+                                <a href="#" class="project-link">View Details <i data-lucide="arrow-up-right"></i></a>
+                            </div>
+                        </article>
+
+                        <!-- Project 2 -->
+                        <article class="project-card reverse">
+                            <div class="project-image-wrapper">
+                                <div class="project-image" style="background-image: url('assets/images/project2.jpg')"></div>
+                                <div class="project-overlay"></div>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-label">Production System</span>
+                                <h3 class="project-title">CM Scholarship System</h3>
+                                <p class="project-desc" style="font-size: 0.95rem;">
+                                    <strong>Overview:</strong> A live government platform handling scholarship scheme rollouts.<br><br>
+                                    <strong>Responsibilities:</strong> Supported active rollouts and resolved mission-critical production issues under active usage. Developed advanced reporting and monitoring capabilities to enhance stability.
+                                </p>
+                                <ul class="project-tech">
+                                    <li>ASP.NET Core</li>
+                                    <li>SQL Server</li>
+                                </ul>
+                                <a href="#" class="project-link">View Details <i data-lucide="arrow-up-right"></i></a>
+                            </div>
+                        </article>
+
+                        <!-- Project 3 -->
+                        <article class="project-card">
+                            <div class="project-image-wrapper">
+                                <div class="project-image" style="background-image: url('assets/images/project1.jpg')"></div>
+                                <div class="project-overlay"></div>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-label">Backend Workflow</span>
+                                <h3 class="project-title">eNivas Accommodation System</h3>
+                                <p class="project-desc" style="font-size: 0.95rem;">
+                                    <strong>Overview:</strong> A centralized system for managing accommodation bookings.<br><br>
+                                    <strong>Responsibilities:</strong> Maintained and enhanced complex booking workflows. Fixed operational bottlenecks and improved overall system stability and usability.
+                                </p>
+                                <ul class="project-tech">
+                                    <li>ASP.NET Core</li>
+                                    <li>SQL Server</li>
+                                </ul>
+                                <a href="#" class="project-link">View Details <i data-lucide="arrow-up-right"></i></a>
+                            </div>
+                        </article>
+
+                        <!-- Project 4 -->
+                        <article class="project-card reverse">
+                            <div class="project-image-wrapper">
+                                <div class="project-image" style="background-image: url('assets/images/project2.jpg')"></div>
+                                <div class="project-overlay"></div>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-label">Legacy Modernization</span>
+                                <h3 class="project-title">Goa Bhavan Management System</h3>
+                                <p class="project-desc" style="font-size: 0.95rem;">
+                                    <strong>Overview:</strong> Reservation and booking workflow management.<br><br>
+                                    <strong>Responsibilities:</strong> Maintained legacy modules while improving allocation logic to boost operational efficiency.
+                                </p>
+                                <ul class="project-tech">
+                                    <li>ASP.NET Web Forms</li>
+                                    <li>C#</li>
+                                    <li>SQL Server</li>
+                                </ul>
+                                <a href="#" class="project-link">View Details <i data-lucide="arrow-up-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Strengths & Philosophy Section -->
+            <section id="philosophy" class="philosophy section-padding">
+                <div class="container">
+                    <h2 class="section-title"><span class="accent">05.</span> Engineering Philosophy</h2>
+                    <p class="project-desc" style="max-width: 800px; margin-bottom: 4rem; font-size: 1.1rem; line-height: 1.8;">
+                        I believe software should solve real-world problems efficiently, remain maintainable over time, and scale with evolving business needs. My focus is always on clean code, reliability, scalability, maintainability, simplicity, and delivering user-focused solutions.
+                    </p>
+
+                    <h2 class="section-title" style="margin-top: 6rem;"><span class="accent">06.</span> What I Bring To A Team</h2>
+                    <div class="principles-grid">
+                        <div class="principle-card">
+                            <i data-lucide="shield-alert"></i>
+                            <h3>Production Reliability</h3>
+                            <p>Proven track record of resolving critical production issues and maintaining system ownership.</p>
+                        </div>
+                        <div class="principle-card">
+                            <i data-lucide="git-branch"></i>
+                            <h3>Workflow Automation</h3>
+                            <p>Deep understanding of digitizing and automating complex government and enterprise workflows.</p>
+                        </div>
+                        <div class="principle-card">
+                            <i data-lucide="server-cog"></i>
+                            <h3>Backend Architecture</h3>
+                            <p>Designing robust backend architectures and navigating both legacy modernization and greenfield projects.</p>
+                        </div>
+                        <div class="principle-card">
+                            <i data-lucide="users"></i>
+                            <h3>Stakeholder Alignment</h3>
+                            <p>Effective communication, translating technical constraints to stakeholders, and delivering real solutions.</p>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title" style="margin-top: 6rem;"><span class="accent">07.</span> Key Achievements</h2>
+                    <div class="timeline-container">
+                        <div class="timeline-line"></div>
+                        <div class="timeline-line-fill"></div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>Project Leadership</h3>
+                                <p>Successfully took ownership of the critical Vehicle Queue Management System mid-development.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>Production Rollouts</h3>
+                                <p>Supported live government scheme rollouts and maintained seamless operation under active usage.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>Technical Advocacy</h3>
+                                <p>Presented technical architectures and solutions directly to senior government stakeholders.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title" style="margin-top: 6rem;"><span class="accent">08.</span> Education & Languages</h2>
+                    <div class="project-grid" style="grid-template-columns: 1fr; max-width: 600px;">
+                        <article class="project-card" style="padding: 2rem;">
+                            <div class="project-info" style="padding: 0;">
+                                <h3 class="project-title" style="font-size: 1.25rem;">Master of Computer Applications (MCA)</h3>
+                                <p class="project-desc" style="margin-bottom: 0;">Jain College of Engineering, Belagavi | Graduated 2023</p>
+                                <hr style="border-color: rgba(255,255,255,0.1); margin: 1.5rem 0;">
+                                <h3 style="font-size: 1.1rem; margin-bottom: 1rem;">Languages</h3>
+                                <ul class="project-tech" style="margin-top: 0;">
+                                    <li>English</li><li>Hindi</li><li>Kannada</li><li>Konkani</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="contact section-padding">
+                <div class="container text-center">
+                    <h2 class="section-title"><span class="accent">09.</span> Let's Talk</h2>
+                    <p class="contact-sub">Currently open for new opportunities to build scalable systems.</p>
+                    
+                    <form class="contact-form" id="contact-form" action="https://formsubmit.co/virekh30@gmail.com" method="POST">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <input type="hidden" name="_next" value="window.location.href">
+                        <input type="hidden" name="_captcha" value="false">
+                        <button type="submit" class="submit-btn">
+                            Send Message <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-grid-bg"></div>
+                <div class="container">
+                    <div class="footer-content">
+                        <h2 class="footer-text">Building scalable systems, one architecture at a time.</h2>
+                        <div class="footer-links">
+                            <a href="https://github.com/VirekhTalwar" target="_blank" class="magnetic-btn"><i data-lucide="github"></i> GitHub</a>
+                            <a href="https://www.linkedin.com/in/virekhtalwar/" target="_blank" class="magnetic-btn"><i data-lucide="linkedin"></i> LinkedIn</a>
+                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=virekh30@gmail.com" target="_blank" class="magnetic-btn"><i data-lucide="mail"></i> Email</a>
+                            <a href="resume/Virekh-Talwar-Resume.pdf" target="_blank" class="magnetic-btn"><i data-lucide="file-text"></i> Resume</a>
+                        </div>
+                    </div>
+                    <div class="terminal-trigger">_</div>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Terminal Easter Egg -->
+    <div id="terminal-modal" class="terminal-modal">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <span class="terminal-title">virekh@dev: ~</span>
+                <button class="terminal-close"><i data-lucide="x"></i></button>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+                <p>Welcome to VT_SYSTEM_V1.</p>
+                <p>Type <span class="accent">'help'</span> for a list of commands.</p>
+                <div class="terminal-input-line">
+                    <span class="prompt">virekh@dev:~$</span>
+                    <input type="text" id="terminal-input" autocomplete="off" autofocus>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- SplitType -->
+    <script src="https://unpkg.com/split-type"></script>
+
+    <!-- Lenis -->
+    <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
