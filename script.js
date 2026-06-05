@@ -486,10 +486,30 @@ function initEasterEggs() {
     }
 }
 
+function initMobileMenu() {
+    const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    
+    if(mobileMenuToggle && navLinks) {
+        mobileMenuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        const navItems = navLinks.querySelectorAll('a');
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+    }
+}
+
 // 6. Initialize App
 document.addEventListener('DOMContentLoaded', () => {
     lucide.createIcons();
     initThreeJS();
     initGSAP();
     initEasterEggs();
+    initMobileMenu();
 });

@@ -221,12 +221,13 @@ ul { list-style: none; }
 }
 
 .hero-name {
-    font-size: clamp(3.5rem, 8vw, 8rem);
+    font-size: clamp(2rem, 9vw, 8rem);
     font-weight: 700;
     line-height: 1.1;
     margin-bottom: 1.5rem;
     color: var(--accent);
     text-shadow: 0 0 20px rgba(0, 245, 255, 0.4);
+    white-space: nowrap;
 }
 
 .role-container {
@@ -747,7 +748,30 @@ ul { list-style: none; }
 
 /* Responsive */
 @media (max-width: 768px) {
-    .nav-links { display: none; }
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(5, 5, 5, 0.95);
+        backdrop-filter: blur(12px);
+        flex-direction: column;
+        padding: 2rem 0;
+        gap: 1.5rem;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+        display: flex;
+        opacity: 0;
+        transform: translateY(-20px);
+        visibility: hidden;
+        pointer-events: none;
+        transition: all 0.3s ease-in-out;
+    }
+    .nav-links.active {
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
+        pointer-events: auto;
+    }
     .mobile-menu-toggle { display: block; }
     .project-card, .project-card.reverse { flex-direction: column; gap: 2rem; }
     .project-image-wrapper { width: 100%; }
